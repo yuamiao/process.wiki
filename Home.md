@@ -32,6 +32,18 @@
 
  5.最近四天阅读的博客：
 
+    ① 讲述css规范和标准
+     http://www.shejidaren.com/css-written-specifications.html
+    ②css选择器权重和属性继承
+     http://www.w3cfuns.com/notes/18338/c656d5027d5d0684789849d5a6f3e57a
+    ③内联对象和块对象
+     http://www.w3cfuns.com/notes/18165/c08efbe3df40752973d3cc2dab79f9e3
+    ④css样式随笔总结
+     http://www.w3cfuns.com/notes/18617/28208abf120bdbbd1cc8db0717a059c7
+
+
+
+
 
 
 
